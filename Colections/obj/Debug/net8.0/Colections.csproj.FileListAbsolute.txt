@@ -1,0 +1,14 @@
+C:\Users\jekor\source\repos\Colections\Colections\obj\Debug\net8.0\Colections.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jekor\source\repos\Colections\Colections\obj\Debug\net8.0\Colections.AssemblyInfoInputs.cache
+C:\Users\jekor\source\repos\Colections\Colections\obj\Debug\net8.0\Colections.AssemblyInfo.cs
+C:\Users\jekor\source\repos\Colections\Colections\obj\Debug\net8.0\Colections.csproj.CoreCompileInputs.cache
+C:\Users\jekor\source\repos\Colections\Colections\bin\Debug\net8.0\Colections.exe
+C:\Users\jekor\source\repos\Colections\Colections\bin\Debug\net8.0\Colections.deps.json
+C:\Users\jekor\source\repos\Colections\Colections\bin\Debug\net8.0\Colections.runtimeconfig.json
+C:\Users\jekor\source\repos\Colections\Colections\bin\Debug\net8.0\Colections.dll
+C:\Users\jekor\source\repos\Colections\Colections\bin\Debug\net8.0\Colections.pdb
+C:\Users\jekor\source\repos\Colections\Colections\obj\Debug\net8.0\Colections.dll
+C:\Users\jekor\source\repos\Colections\Colections\obj\Debug\net8.0\refint\Colections.dll
+C:\Users\jekor\source\repos\Colections\Colections\obj\Debug\net8.0\Colections.pdb
+C:\Users\jekor\source\repos\Colections\Colections\obj\Debug\net8.0\Colections.genruntimeconfig.cache
+C:\Users\jekor\source\repos\Colections\Colections\obj\Debug\net8.0\ref\Colections.dll
